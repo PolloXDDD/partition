@@ -1,0 +1,151 @@
+method,case,n,target,K,seed,pi_digits_count,attempts,pi_digits_used,phase,phase1_message,balance_steps,final_message,left,right
+digits,I23,23,132,10000,0,20000,10000,0,balancing,No partition found,100001,Abort safety,,
+digits,J23,23,143,10000,0,20000,10000,0,balancing,No partition found,100001,Abort safety,,
+digits,G21,21,203,10000,0,20000,10000,0,balancing,No partition found,100001,Abort safety,,
+digits,H21,21,201,10000,0,20000,10000,0,balancing,No partition found,100001,Abort safety,,
+digits,D13,13,42,10000,0,20000,1016,0,pi-permutation,Success,0,Success,7 7 7 7 7 7,6 6 6 6 6 6 6
+digits,F12,12,35,10000,0,20000,6,0,pi-permutation,Success,0,Success,7 7 7 7 7,5 5 5 5 5 5 5
+digits,B11,11,45,10000,0,20000,72,0,pi-permutation,Success,0,Success,8 13 8 8 8,10 5 10 10 5 5
+digits,C11,11,30,10000,0,20000,57,0,pi-permutation,Success,0,Success,5 5 5 5 5 5,6 6 6 6 6
+digits,E11,11,28,10000,0,20000,80,0,pi-permutation,Success,0,Success,7 7 7 7,4 4 4 4 4 4 4
+digits,A10,10,35,10000,0,20000,4,0,pi-permutation,Success,0,Success,9 9 4 9 4,7 7 7 7 7
+digits,I23,23,132,10000,1,20000,10000,0,balancing,No partition found,100001,Abort safety,,
+digits,J23,23,143,10000,1,20000,10000,0,balancing,No partition found,100001,Abort safety,,
+digits,G21,21,203,10000,1,20000,10000,0,balancing,No partition found,100001,Abort safety,,
+digits,H21,21,201,10000,1,20000,10000,0,balancing,No partition found,100001,Abort safety,,
+digits,D13,13,42,10000,1,20000,98,0,pi-permutation,Success,0,Success,6 6 6 6 6 6 6,7 7 7 7 7 7
+digits,F12,12,35,10000,1,20000,183,0,pi-permutation,Success,0,Success,7 7 7 7 7,5 5 5 5 5 5 5
+digits,B11,11,45,10000,1,20000,55,0,pi-permutation,Success,0,Success,10 5 10 5 10 5,8 13 8 8 8
+digits,C11,11,30,10000,1,20000,89,0,pi-permutation,Success,0,Success,5 5 5 5 5 5,6 6 6 6 6
+digits,E11,11,28,10000,1,20000,89,0,pi-permutation,Success,0,Success,4 4 4 4 4 4 4,7 7 7 7
+digits,A10,10,35,10000,1,20000,63,0,pi-permutation,Success,0,Success,4 4 9 9 9,7 7 7 7 7
+digits,I23,23,132,10000,7,20000,10000,0,balancing,No partition found,100001,Abort safety,,
+digits,J23,23,143,10000,7,20000,10000,0,balancing,No partition found,100001,Abort safety,,
+digits,G21,21,203,10000,7,20000,10000,0,balancing,No partition found,100001,Abort safety,,
+digits,H21,21,201,10000,7,20000,10000,0,balancing,No partition found,100001,Abort safety,,
+digits,D13,13,42,10000,7,20000,136,0,pi-permutation,Success,0,Success,7 7 7 7 7 7,6 6 6 6 6 6 6
+digits,F12,12,35,10000,7,20000,4,0,pi-permutation,Success,0,Success,5 5 5 5 5 5 5,7 7 7 7 7
+digits,B11,11,45,10000,7,20000,397,0,pi-permutation,Success,0,Success,5 10 10 5 10 5,8 8 8 13 8
+digits,C11,11,30,10000,7,20000,53,0,pi-permutation,Success,0,Success,5 5 5 5 5 5,6 6 6 6 6
+digits,E11,11,28,10000,7,20000,145,0,pi-permutation,Success,0,Success,4 4 4 4 4 4 4,7 7 7 7
+digits,A10,10,35,10000,7,20000,37,0,pi-permutation,Success,0,Success,9 9 4 9 4,7 7 7 7 7
+digits,I23,23,132,10000,42,20000,10000,0,balancing,No partition found,100001,Abort safety,,
+digits,J23,23,143,10000,42,20000,10000,0,balancing,No partition found,100001,Abort safety,,
+digits,G21,21,203,10000,42,20000,10000,0,balancing,No partition found,100001,Abort safety,,
+digits,H21,21,201,10000,42,20000,10000,0,balancing,No partition found,100001,Abort safety,,
+digits,D13,13,42,10000,42,20000,277,0,pi-permutation,Success,0,Success,7 7 7 7 7 7,6 6 6 6 6 6 6
+digits,F12,12,35,10000,42,20000,54,0,pi-permutation,Success,0,Success,5 5 5 5 5 5 5,7 7 7 7 7
+digits,B11,11,45,10000,42,20000,157,0,pi-permutation,Success,0,Success,8 8 13 8 8,10 5 10 10 5 5
+digits,C11,11,30,10000,42,20000,168,0,pi-permutation,Success,0,Success,5 5 5 5 5 5,6 6 6 6 6
+digits,E11,11,28,10000,42,20000,158,0,pi-permutation,Success,0,Success,4 4 4 4 4 4 4,7 7 7 7
+digits,A10,10,35,10000,42,20000,28,0,pi-permutation,Success,0,Success,7 7 7 7 7,9 9 9 4 4
+digits,I23,23,132,10000,2026,20000,10000,0,balancing,No partition found,100001,Abort safety,,
+digits,J23,23,143,10000,2026,20000,10000,0,balancing,No partition found,100001,Abort safety,,
+digits,G21,21,203,10000,2026,20000,10000,0,balancing,No partition found,100001,Abort safety,,
+digits,H21,21,201,10000,2026,20000,10000,0,balancing,No partition found,100001,Abort safety,,
+digits,D13,13,42,10000,2026,20000,833,0,pi-permutation,Success,0,Success,6 6 6 6 6 6 6,7 7 7 7 7 7
+digits,F12,12,35,10000,2026,20000,176,0,pi-permutation,Success,0,Success,5 5 5 5 5 5 5,7 7 7 7 7
+digits,B11,11,45,10000,2026,20000,74,0,pi-permutation,Success,0,Success,10 10 5 10 5 5,13 8 8 8 8
+digits,C11,11,30,10000,2026,20000,21,0,pi-permutation,Success,0,Success,5 5 5 5 5 5,6 6 6 6 6
+digits,E11,11,28,10000,2026,20000,64,0,pi-permutation,Success,0,Success,7 7 7 7,4 4 4 4 4 4 4
+digits,A10,10,35,10000,2026,20000,39,0,pi-permutation,Success,0,Success,7 7 7 7 7,9 4 9 9 4
+digits,I23,23,132,100000,0,20000,100000,0,balancing,No partition found,100001,Abort safety,,
+digits,J23,23,143,100000,0,20000,100000,0,balancing,No partition found,100001,Abort safety,,
+digits,G21,21,203,100000,0,20000,100000,0,balancing,No partition found,100001,Abort safety,,
+digits,H21,21,201,100000,0,20000,100000,0,balancing,No partition found,100001,Abort safety,,
+digits,D13,13,42,100000,0,20000,1016,0,pi-permutation,Success,0,Success,7 7 7 7 7 7,6 6 6 6 6 6 6
+digits,F12,12,35,100000,0,20000,6,0,pi-permutation,Success,0,Success,7 7 7 7 7,5 5 5 5 5 5 5
+digits,B11,11,45,100000,0,20000,72,0,pi-permutation,Success,0,Success,8 13 8 8 8,10 5 10 10 5 5
+digits,C11,11,30,100000,0,20000,57,0,pi-permutation,Success,0,Success,5 5 5 5 5 5,6 6 6 6 6
+digits,E11,11,28,100000,0,20000,80,0,pi-permutation,Success,0,Success,7 7 7 7,4 4 4 4 4 4 4
+digits,A10,10,35,100000,0,20000,4,0,pi-permutation,Success,0,Success,9 9 4 9 4,7 7 7 7 7
+digits,I23,23,132,100000,1,20000,100000,0,balancing,No partition found,100001,Abort safety,,
+digits,J23,23,143,100000,1,20000,100000,0,balancing,No partition found,100001,Abort safety,,
+digits,G21,21,203,100000,1,20000,100000,0,balancing,No partition found,100001,Abort safety,,
+digits,H21,21,201,100000,1,20000,100000,0,balancing,No partition found,100001,Abort safety,,
+digits,D13,13,42,100000,1,20000,98,0,pi-permutation,Success,0,Success,6 6 6 6 6 6 6,7 7 7 7 7 7
+digits,F12,12,35,100000,1,20000,183,0,pi-permutation,Success,0,Success,7 7 7 7 7,5 5 5 5 5 5 5
+digits,B11,11,45,100000,1,20000,55,0,pi-permutation,Success,0,Success,10 5 10 5 10 5,8 13 8 8 8
+digits,C11,11,30,100000,1,20000,89,0,pi-permutation,Success,0,Success,5 5 5 5 5 5,6 6 6 6 6
+digits,E11,11,28,100000,1,20000,89,0,pi-permutation,Success,0,Success,4 4 4 4 4 4 4,7 7 7 7
+digits,A10,10,35,100000,1,20000,63,0,pi-permutation,Success,0,Success,4 4 9 9 9,7 7 7 7 7
+digits,I23,23,132,100000,7,20000,100000,0,balancing,No partition found,100001,Abort safety,,
+digits,J23,23,143,100000,7,20000,100000,0,balancing,No partition found,100001,Abort safety,,
+digits,G21,21,203,100000,7,20000,100000,0,balancing,No partition found,100001,Abort safety,,
+digits,H21,21,201,100000,7,20000,100000,0,balancing,No partition found,100001,Abort safety,,
+digits,D13,13,42,100000,7,20000,136,0,pi-permutation,Success,0,Success,7 7 7 7 7 7,6 6 6 6 6 6 6
+digits,F12,12,35,100000,7,20000,4,0,pi-permutation,Success,0,Success,5 5 5 5 5 5 5,7 7 7 7 7
+digits,B11,11,45,100000,7,20000,397,0,pi-permutation,Success,0,Success,5 10 10 5 10 5,8 8 8 13 8
+digits,C11,11,30,100000,7,20000,53,0,pi-permutation,Success,0,Success,5 5 5 5 5 5,6 6 6 6 6
+digits,E11,11,28,100000,7,20000,145,0,pi-permutation,Success,0,Success,4 4 4 4 4 4 4,7 7 7 7
+digits,A10,10,35,100000,7,20000,37,0,pi-permutation,Success,0,Success,9 9 4 9 4,7 7 7 7 7
+digits,I23,23,132,100000,42,20000,100000,0,balancing,No partition found,100001,Abort safety,,
+digits,J23,23,143,100000,42,20000,100000,0,balancing,No partition found,100001,Abort safety,,
+digits,G21,21,203,100000,42,20000,100000,0,balancing,No partition found,100001,Abort safety,,
+digits,H21,21,201,100000,42,20000,100000,0,balancing,No partition found,100001,Abort safety,,
+digits,D13,13,42,100000,42,20000,277,0,pi-permutation,Success,0,Success,7 7 7 7 7 7,6 6 6 6 6 6 6
+digits,F12,12,35,100000,42,20000,54,0,pi-permutation,Success,0,Success,5 5 5 5 5 5 5,7 7 7 7 7
+digits,B11,11,45,100000,42,20000,157,0,pi-permutation,Success,0,Success,8 8 13 8 8,10 5 10 10 5 5
+digits,C11,11,30,100000,42,20000,168,0,pi-permutation,Success,0,Success,5 5 5 5 5 5,6 6 6 6 6
+digits,E11,11,28,100000,42,20000,158,0,pi-permutation,Success,0,Success,4 4 4 4 4 4 4,7 7 7 7
+digits,A10,10,35,100000,42,20000,28,0,pi-permutation,Success,0,Success,7 7 7 7 7,9 9 9 4 4
+digits,I23,23,132,100000,2026,20000,100000,0,balancing,No partition found,100001,Abort safety,,
+digits,J23,23,143,100000,2026,20000,100000,0,balancing,No partition found,100001,Abort safety,,
+digits,G21,21,203,100000,2026,20000,100000,0,balancing,No partition found,100001,Abort safety,,
+digits,H21,21,201,100000,2026,20000,100000,0,balancing,No partition found,100001,Abort safety,,
+digits,D13,13,42,100000,2026,20000,833,0,pi-permutation,Success,0,Success,6 6 6 6 6 6 6,7 7 7 7 7 7
+digits,F12,12,35,100000,2026,20000,176,0,pi-permutation,Success,0,Success,5 5 5 5 5 5 5,7 7 7 7 7
+digits,B11,11,45,100000,2026,20000,74,0,pi-permutation,Success,0,Success,10 10 5 10 5 5,13 8 8 8 8
+digits,C11,11,30,100000,2026,20000,21,0,pi-permutation,Success,0,Success,5 5 5 5 5 5,6 6 6 6 6
+digits,E11,11,28,100000,2026,20000,64,0,pi-permutation,Success,0,Success,7 7 7 7,4 4 4 4 4 4 4
+digits,A10,10,35,100000,2026,20000,39,0,pi-permutation,Success,0,Success,7 7 7 7 7,9 4 9 9 4
+digits,I23,23,132,1000000,0,20000,1000000,0,balancing,No partition found,100001,Abort safety,,
+digits,J23,23,143,1000000,0,20000,1000000,0,balancing,No partition found,100001,Abort safety,,
+digits,G21,21,203,1000000,0,20000,1000000,0,balancing,No partition found,100001,Abort safety,,
+digits,H21,21,201,1000000,0,20000,1000000,0,balancing,No partition found,100001,Abort safety,,
+digits,D13,13,42,1000000,0,20000,1016,0,pi-permutation,Success,0,Success,7 7 7 7 7 7,6 6 6 6 6 6 6
+digits,F12,12,35,1000000,0,20000,6,0,pi-permutation,Success,0,Success,7 7 7 7 7,5 5 5 5 5 5 5
+digits,B11,11,45,1000000,0,20000,72,0,pi-permutation,Success,0,Success,8 13 8 8 8,10 5 10 10 5 5
+digits,C11,11,30,1000000,0,20000,57,0,pi-permutation,Success,0,Success,5 5 5 5 5 5,6 6 6 6 6
+digits,E11,11,28,1000000,0,20000,80,0,pi-permutation,Success,0,Success,7 7 7 7,4 4 4 4 4 4 4
+digits,A10,10,35,1000000,0,20000,4,0,pi-permutation,Success,0,Success,9 9 4 9 4,7 7 7 7 7
+digits,I23,23,132,1000000,1,20000,1000000,0,balancing,No partition found,100001,Abort safety,,
+digits,J23,23,143,1000000,1,20000,1000000,0,balancing,No partition found,100001,Abort safety,,
+digits,G21,21,203,1000000,1,20000,1000000,0,balancing,No partition found,100001,Abort safety,,
+digits,H21,21,201,1000000,1,20000,1000000,0,balancing,No partition found,100001,Abort safety,,
+digits,D13,13,42,1000000,1,20000,98,0,pi-permutation,Success,0,Success,6 6 6 6 6 6 6,7 7 7 7 7 7
+digits,F12,12,35,1000000,1,20000,183,0,pi-permutation,Success,0,Success,7 7 7 7 7,5 5 5 5 5 5 5
+digits,B11,11,45,1000000,1,20000,55,0,pi-permutation,Success,0,Success,10 5 10 5 10 5,8 13 8 8 8
+digits,C11,11,30,1000000,1,20000,89,0,pi-permutation,Success,0,Success,5 5 5 5 5 5,6 6 6 6 6
+digits,E11,11,28,1000000,1,20000,89,0,pi-permutation,Success,0,Success,4 4 4 4 4 4 4,7 7 7 7
+digits,A10,10,35,1000000,1,20000,63,0,pi-permutation,Success,0,Success,4 4 9 9 9,7 7 7 7 7
+digits,I23,23,132,1000000,7,20000,1000000,0,balancing,No partition found,100001,Abort safety,,
+digits,J23,23,143,1000000,7,20000,1000000,0,balancing,No partition found,100001,Abort safety,,
+digits,G21,21,203,1000000,7,20000,1000000,0,balancing,No partition found,100001,Abort safety,,
+digits,H21,21,201,1000000,7,20000,1000000,0,balancing,No partition found,100001,Abort safety,,
+digits,D13,13,42,1000000,7,20000,136,0,pi-permutation,Success,0,Success,7 7 7 7 7 7,6 6 6 6 6 6 6
+digits,F12,12,35,1000000,7,20000,4,0,pi-permutation,Success,0,Success,5 5 5 5 5 5 5,7 7 7 7 7
+digits,B11,11,45,1000000,7,20000,397,0,pi-permutation,Success,0,Success,5 10 10 5 10 5,8 8 8 13 8
+digits,C11,11,30,1000000,7,20000,53,0,pi-permutation,Success,0,Success,5 5 5 5 5 5,6 6 6 6 6
+digits,E11,11,28,1000000,7,20000,145,0,pi-permutation,Success,0,Success,4 4 4 4 4 4 4,7 7 7 7
+digits,A10,10,35,1000000,7,20000,37,0,pi-permutation,Success,0,Success,9 9 4 9 4,7 7 7 7 7
+digits,I23,23,132,1000000,42,20000,1000000,0,balancing,No partition found,100001,Abort safety,,
+digits,J23,23,143,1000000,42,20000,1000000,0,balancing,No partition found,100001,Abort safety,,
+digits,G21,21,203,1000000,42,20000,1000000,0,balancing,No partition found,100001,Abort safety,,
+digits,H21,21,201,1000000,42,20000,1000000,0,balancing,No partition found,100001,Abort safety,,
+digits,D13,13,42,1000000,42,20000,277,0,pi-permutation,Success,0,Success,7 7 7 7 7 7,6 6 6 6 6 6 6
+digits,F12,12,35,1000000,42,20000,54,0,pi-permutation,Success,0,Success,5 5 5 5 5 5 5,7 7 7 7 7
+digits,B11,11,45,1000000,42,20000,157,0,pi-permutation,Success,0,Success,8 8 13 8 8,10 5 10 10 5 5
+digits,C11,11,30,1000000,42,20000,168,0,pi-permutation,Success,0,Success,5 5 5 5 5 5,6 6 6 6 6
+digits,E11,11,28,1000000,42,20000,158,0,pi-permutation,Success,0,Success,4 4 4 4 4 4 4,7 7 7 7
+digits,A10,10,35,1000000,42,20000,28,0,pi-permutation,Success,0,Success,7 7 7 7 7,9 9 9 4 4
+digits,I23,23,132,1000000,2026,20000,1000000,0,balancing,No partition found,100001,Abort safety,,
+digits,J23,23,143,1000000,2026,20000,1000000,0,balancing,No partition found,100001,Abort safety,,
+digits,G21,21,203,1000000,2026,20000,1000000,0,balancing,No partition found,100001,Abort safety,,
+digits,H21,21,201,1000000,2026,20000,1000000,0,balancing,No partition found,100001,Abort safety,,
+digits,D13,13,42,1000000,2026,20000,833,0,pi-permutation,Success,0,Success,6 6 6 6 6 6 6,7 7 7 7 7 7
+digits,F12,12,35,1000000,2026,20000,176,0,pi-permutation,Success,0,Success,5 5 5 5 5 5 5,7 7 7 7 7
+digits,B11,11,45,1000000,2026,20000,74,0,pi-permutation,Success,0,Success,10 10 5 10 5 5,13 8 8 8 8
+digits,C11,11,30,1000000,2026,20000,21,0,pi-permutation,Success,0,Success,5 5 5 5 5 5,6 6 6 6 6
+digits,E11,11,28,1000000,2026,20000,64,0,pi-permutation,Success,0,Success,7 7 7 7,4 4 4 4 4 4 4
+digits,A10,10,35,1000000,2026,20000,39,0,pi-permutation,Success,0,Success,7 7 7 7 7,9 4 9 9 4

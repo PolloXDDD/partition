@@ -1,4 +1,4 @@
-metodo,caso,n,objetivo,K,semilla,pi_digits_count,intentos,pi_digits_used,fase,mensaje_fase1,pasos_balanceo,mensaje_final,lado_a,lado_b
+method,case,n,target,K,seed,pi_digits_count,attempts,pi_digits_used,phase,phase1_message,balance_steps,final_message,left,right
 pi,I23,23,132,10000,,220001,10000,220000,balancing,No partition found,100001,Abort safety,,
 pi,J23,23,143,10000,,220001,10000,220000,balancing,No partition found,100001,Abort safety,,
 pi,G21,21,203,10000,,200001,10000,200000,balancing,No partition found,100001,Abort safety,,
@@ -19,3 +19,13 @@ pi,B11,11,45,100000,,1000001,1362,13620,pi-permutation,Success,0,Success,8 8 8 8
 pi,C11,11,30,100000,,1000001,524,5240,pi-permutation,Success,0,Success,5 5 5 5 5 5,6 6 6 6 6
 pi,E11,11,28,100000,,1000001,479,4790,pi-permutation,Success,0,Success,7 7 7 7,4 4 4 4 4 4 4
 pi,A10,10,35,100000,,900001,412,3708,pi-permutation,Success,0,Success,7 7 7 7 7,9 9 4 9 4
+pi,I23,23,132,1000000,,22000001,1000000,22000000,balancing,No partition found,100001,Abort safety,,
+pi,J23,23,143,1000000,,22000001,1000000,22000000,balancing,No partition found,100001,Abort safety,,
+pi,G21,21,203,1000000,,20000001,1000000,20000000,balancing,No partition found,100001,Abort safety,,
+pi,H21,21,201,1000000,,20000001,1000000,20000000,balancing,No partition found,100001,Abort safety,,
+pi,D13,13,42,1000000,,12000001,1270,15240,pi-permutation,Success,0,Success,7 7 7 7 7 7,6 6 6 6 6 6 6
+pi,F12,12,35,1000000,,11000001,520,5720,pi-permutation,Success,0,Success,5 5 5 5 5 5 5,7 7 7 7 7
+pi,B11,11,45,1000000,,10000001,1362,13620,pi-permutation,Success,0,Success,8 8 8 8 13,10 10 5 5 10 5
+pi,C11,11,30,1000000,,10000001,524,5240,pi-permutation,Success,0,Success,5 5 5 5 5 5,6 6 6 6 6
+pi,E11,11,28,1000000,,10000001,479,4790,pi-permutation,Success,0,Success,7 7 7 7,4 4 4 4 4 4 4
+pi,A10,10,35,1000000,,9000001,412,3708,pi-permutation,Success,0,Success,7 7 7 7 7,9 9 4 9 4
