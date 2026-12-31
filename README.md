@@ -23,3 +23,13 @@ El balanceo parte de sumas 43 y 47. Pasa un 5 a la izquierda y queda en 48 y 42.
 - Con solo dos valores distintos, `[6, 6, 6, 7, 6, 7, 6, 6, 7, 6, 7, 7, 7]` falla en todas las configuraciones del cuaderno. Siete seises y seis sietes suman 42 por lado. El balanceo alterna entre (38, 46) y (44, 40).
 
 Se ejecutaron las celdas completas sin modificar el archivo. El fallo demostrado es un falso negativo. El límite de pasos del balanceo impide atribuirle tiempo exponencial a partir del ciclo.
+
+## Reproducción
+
+En la raíz del repositorio, con Python 3 y `mpmath` 1.3.0, ejecuta
+
+```sh
+python verificar.py
+```
+
+El [verificador](verificar.py) valida las particiones y las multiplicidades de los casos de 10 y 11 números. Ejecuta cada celda de código completa en el orden original y comprueba cada versión antes de que la siguiente la reemplace. También compara la huella SHA-256 del archivo antes y después. La primera definición realiza 10 000 001 pasos de balanceo por cada fallo, así que la prueba puede tardar unos segundos.
