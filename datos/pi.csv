@@ -1,0 +1,21 @@
+metodo,caso,n,objetivo,K,semilla,pi_digits_count,intentos,pi_digits_used,fase,mensaje_fase1,pasos_balanceo,mensaje_final,lado_a,lado_b
+pi,I23,23,132,10000,,220001,10000,220000,balancing,No partition found,100001,Abort safety,,
+pi,J23,23,143,10000,,220001,10000,220000,balancing,No partition found,100001,Abort safety,,
+pi,G21,21,203,10000,,200001,10000,200000,balancing,No partition found,100001,Abort safety,,
+pi,H21,21,201,10000,,200001,10000,200000,balancing,No partition found,100001,Abort safety,,
+pi,D13,13,42,10000,,120001,1270,15240,pi-permutation,Success,0,Success,7 7 7 7 7 7,6 6 6 6 6 6 6
+pi,F12,12,35,10000,,110001,520,5720,pi-permutation,Success,0,Success,5 5 5 5 5 5 5,7 7 7 7 7
+pi,B11,11,45,10000,,100001,1362,13620,pi-permutation,Success,0,Success,8 8 8 8 13,10 10 5 5 10 5
+pi,C11,11,30,10000,,100001,524,5240,pi-permutation,Success,0,Success,5 5 5 5 5 5,6 6 6 6 6
+pi,E11,11,28,10000,,100001,479,4790,pi-permutation,Success,0,Success,7 7 7 7,4 4 4 4 4 4 4
+pi,A10,10,35,10000,,90001,412,3708,pi-permutation,Success,0,Success,7 7 7 7 7,9 9 4 9 4
+pi,I23,23,132,100000,,2200001,100000,2200000,balancing,No partition found,100001,Abort safety,,
+pi,J23,23,143,100000,,2200001,100000,2200000,balancing,No partition found,100001,Abort safety,,
+pi,G21,21,203,100000,,2000001,100000,2000000,balancing,No partition found,100001,Abort safety,,
+pi,H21,21,201,100000,,2000001,100000,2000000,balancing,No partition found,100001,Abort safety,,
+pi,D13,13,42,100000,,1200001,1270,15240,pi-permutation,Success,0,Success,7 7 7 7 7 7,6 6 6 6 6 6 6
+pi,F12,12,35,100000,,1100001,520,5720,pi-permutation,Success,0,Success,5 5 5 5 5 5 5,7 7 7 7 7
+pi,B11,11,45,100000,,1000001,1362,13620,pi-permutation,Success,0,Success,8 8 8 8 13,10 10 5 5 10 5
+pi,C11,11,30,100000,,1000001,524,5240,pi-permutation,Success,0,Success,5 5 5 5 5 5,6 6 6 6 6
+pi,E11,11,28,100000,,1000001,479,4790,pi-permutation,Success,0,Success,7 7 7 7,4 4 4 4 4 4 4
+pi,A10,10,35,100000,,900001,412,3708,pi-permutation,Success,0,Success,7 7 7 7 7,9 9 4 9 4

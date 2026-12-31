@@ -43,3 +43,7 @@ El [certificado de minimalidad](MINIMALIDAD.md) prueba que no hay fallos más co
 El [análisis del barajado](FAMILIAS.md) da un caso de 21 enteros y dos familias infinitas. Una empieza con la lista ordenada `[11]*11 + [13]*11 + [22]`. Su solución es 11 × 11 + 22 = 11 × 13 = 143. Ninguna secuencia de dígitos decimales permite encontrarla con el barajado original.
 
 Los [diez casos de prueba](casos.py) incluyen ambos lados de cada solución, en el orden de entrada utilizado para reproducir el fallo.
+
+## Más rondas y barajados con semilla
+
+La [comparación de presupuestos](EXPERIMENTOS.md) incluye los CSV de cada método. La semilla 74 con `random.Random(74).shuffle` resolvió los diez casos en un máximo de 2 859 intentos por entrada. Con π y su barajado original se resuelven seis.
