@@ -9,15 +9,27 @@ from experiment import load_original
 from partition_shuffle import hybrid_shuffle_partition
 from sat.benchmark_source import ARCHIVES
 from sat.cases import selected
+from sat.check import load_cases, verified_instance
 from verify import check, read_notebook
 
 FIELDS = ["name", "variables", "clauses", "items", "target_digits", "method", "K",
           "seed", "attempts", "phase1_message", "balance_steps", "status", "decoded_assignment"]
 
 
+def inputs(cache, sizes):
+    if cache is None:
+        bundle = {record["variables"]: record for record in load_cases()}
+        for size in sizes:
+            record = bundle[size]
+            yield record["name"], verified_instance(record)
+    else:
+        for name, instance, _, _ in selected(cache, sizes):
+            yield name, instance
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("cache", help="Local directory for SATLIB downloads")
+    parser.add_argument("cache", nargs="?", help="Rebuild from SATLIB in this directory instead of using the offline bundle")
     parser.add_argument("--sizes", type=int, nargs="+", choices=list(ARCHIVES), default=list(ARCHIVES))
     parser.add_argument("--methods", nargs="+", choices=["original", "shuffle"],
                         default=["original", "shuffle"])
@@ -29,7 +41,7 @@ def main():
         original = load_original()["hybrid_pi_partition"]
     writer = csv.writer(sys.stdout, lineterminator="\n")
     writer.writerow(FIELDS)
-    for name, instance, _, _ in selected(args.cache, args.sizes):
+    for name, instance in inputs(args.cache, args.sizes):
         runs = []
         if "original" in args.methods:
             runs.append(("original", 400, None))

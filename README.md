@@ -81,4 +81,4 @@ The first definition executes 10,000,001 balancing steps on a miss, so verificat
 
 ## Satisfiable 3-SAT benchmarks
 
-The [SATLIB experiment](sat/README.md) reduces five independently solved formulas to positive integer lists. The largest has 250 variables, 1,065 clauses and 2,631 Partition items. The [compressed inputs and witnesses](data/sat_partition.json.gz) can be verified offline with `python -m sat.check`.
+The [SATLIB experiment](sat/README.md) reduces five independently solved formulas to positive integer lists. The largest has 250 variables, 1,065 clauses and 2,631 Partition items. The original missed all five. Each of seeds 0, 42 and 74 also missed all five at 10,000 shuffles per case. [Results and proof](sat/WHY.md) explain the obstruction. The [compressed inputs and witnesses](data/sat_partition.json.gz) can be verified offline with `python -m sat.check`.

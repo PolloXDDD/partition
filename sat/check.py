@@ -20,7 +20,7 @@ def load_cases():
     return json.loads(payload)
 
 
-def check_case(record):
+def verified_instance(record):
     name = record["name"]
     n, m = record["variables"], record["clauses"]
     values = list(map(int, record["numbers"]))
@@ -52,6 +52,14 @@ def check_case(record):
     check(instance.encode_witness(bits) == indices, name)
     check(instance.decode_partition(a, b) == instance.decode_partition(b, a) == bits, name)
 
+    return instance
+
+
+def check_case(record):
+    instance = verified_instance(record)
+    name = record["name"]
+    n, m = instance.variables, len(instance.clauses)
+    values, clauses, target = instance.numbers, instance.clauses, instance.target
     # Once balancing has exactly one item from every variable pair, the left
     # side holds the larger in odd-numbered pairs and the smaller in even ones.
     check(m >= n >= 2, name)
