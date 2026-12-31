@@ -77,3 +77,7 @@ python audit.py
 ```
 
 The first definition executes 10,000,001 balancing steps on a miss, so verification may take a few seconds. The observed cycles demonstrate missed solutions. The safety limits bound the original loops.
+
+## Satisfiable 3-SAT benchmarks
+
+The [SATLIB experiment](sat/README.md) reduces five independently solved formulas to positive integer lists. The largest has 250 variables, 1,065 clauses and 2,631 Partition items. The [compressed inputs and witnesses](data/sat_partition.json.gz) can be verified offline with `python -m sat.check`.
