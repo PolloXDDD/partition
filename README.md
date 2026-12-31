@@ -33,3 +33,7 @@ python verificar.py
 ```
 
 El [verificador](verificar.py) valida las particiones y las multiplicidades de los casos de 10 y 11 números. Ejecuta cada celda de código completa en el orden original y comprueba cada versión antes de que la siguiente la reemplace. También compara la huella SHA-256 del archivo antes y después. La primera definición realiza 10 000 001 pasos de balanceo por cada fallo, así que la prueba puede tardar unos segundos.
+
+## Longitud mínima
+
+El [certificado de minimalidad](MINIMALIDAD.md) prueba que no hay fallos más cortos, incluso permitiendo enteros de cualquier tamaño. El mínimo es **10** para los 400 intentos predeterminados de la última celda y **11** para cualquiera de las configuraciones de 500 y 1 000 intentos del cuaderno. Para comprobarlo, ejecuta `python minimalidad.py`.
