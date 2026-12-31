@@ -65,3 +65,43 @@ The first m positions include an m and an m+2. If the scan has taken only copies
 The left sum starts at m². Two moves of m+2 bring it to T+4. It then sends one m to the right and gets it back. For m = 11 the correct target is 143 and the left sum follows 121 → 134 → 147 → 136 → 147.
 
 The proofs rely on a single decimal digit per swap. Python's `random.Random(seed).shuffle` can choose across the full index range, so the obstruction disappears. See [the trials](EXPERIMENTS.md) for how often it succeeds.
+
+## What happens with a full random shuffle?
+
+Consider the two-value family from I23. This calculation models **independent, uniformly random permutations**. Once a Python seed is fixed, its actual sequence is deterministic. The formula is a model for the cost of finding a partition, separate from the measured seed results.
+
+The target is T = m(m+1). Every one of the first m numbers fits because each is at most m+1. A mixture is fatal because a solution must use just one value. Conversely, either monochromatic prefix works.
+
+- If the first m numbers are all m+1, the sum is already T.
+- If they are all m, the capacity left is m. The scan skips every m+1 and eventually accepts the last m.
+
+There are $\binom{2m+1}{m}$ equally likely sets of m positions at the start. Exactly one set contains all copies of m+1, and exactly m+1 sets contain only copies of m. The per-attempt success probability and the chance of success within K independent attempts are
+
+$$
+p_m = \frac{m+2}{\binom{2m+1}{m}},
+\qquad
+P(\text{hit by }K) = 1-(1-p_m)^K .
+$$
+
+| Number of items | m | Mean attempts to first hit | Attempts for at least 95% success |
+|---:|---:|---:|---:|
+| 23 | 11 | 104,006 | 311,573 |
+| 27 | 13 | 1,337,220 | 4,005,952 |
+| 31 | 15 | 17,678,835 | 52,961,056 |
+| 41 | 20 | 12,233,133,510 | 36,647,192,862 |
+
+With independent retries until success, the expected attempt count is $1/p_m = \Theta(4^m/m^{3/2})$ by the central binomial coefficient estimate. That grows exponentially in the number of items $n=2m+1$. Each number has $\Theta(\log m)$ bits. For a binary input of length $L=\Theta(m\log m)$ this gives $2^{\Theta(L/\log L)}$ expected attempts, which is superpolynomial in L.
+
+**Scope of the claim.** In the supplied notebook the attempt count and balancing steps are capped. The finite program can return a false negative when a cap is reached. The exponential estimate describes independent uniform retries until success, or the budget needed to maintain a fixed nonzero success probability as n grows. It does not assert exponential running time for a fixed-budget call.
+
+To reproduce the probability and quantile calculations without subtracting nearly equal floating-point numbers, use
+
+```python
+from math import ceil, comb, expm1, log, log1p
+
+m, K = 15, 10_000_000
+p = (m + 2) / comb(2*m + 1, m)
+chance = -expm1(K * log1p(-p))
+attempts_95 = ceil(log(0.05) / log1p(-p))
+print(chance, attempts_95)
+```

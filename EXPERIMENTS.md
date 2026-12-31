@@ -22,6 +22,10 @@ All **1,010 input–seed combinations** succeeded by one million attempts with P
 
 Seed 74 was the only seed to solve every case within 10,000 attempts. It was chosen **after** the sweep. This observation gives no guarantee on new inputs. The same seed and input always use the same sequence prefix at each budget. The ten outcomes for a seed may be correlated.
 
+![Cumulative shares of 101 seeds reaching the target across four hard inputs. All reach 100 percent before one million attempts.](data/shuffle.svg)
+
+The curves use actual first hits, including budgets between the tested cutoffs. To regenerate the figure with Matplotlib installed, run `python plot_results.py`. The [probability calculation](FAMILIES.md#what-happens-with-a-full-random-shuffle) explains why larger members of I23's family may still require many more attempts.
+
 ## What changed
 
 [experiment.py](experiment.py) executes every complete original code cell and tests the last definition. The original file is checked by SHA-256. The seeded experiments temporarily replace only the shuffle function in the execution namespace. A `finally` block restores it. All four modes preserve the notebook's greedy selection, complement construction, balancing and safety cap.
