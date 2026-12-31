@@ -4,7 +4,7 @@
 
 ## Results by case
 
-All **1,010 input–seed combinations** succeeded by one million attempts with Python's shuffle. The latest first hit was attempt **782,604** on J23 with seed 4. The final three columns count successful seeds out of 101. The generator restarts for each input and budget.
+All **1,010 input–seed combinations** succeeded by one million attempts with Python's shuffle. The latest first hit was attempt **782,604** on J23 with seed 4. All 1,010 trials were repeated with a 10,000,000 budget. Every first-hit index and both ordered sides matched the million-budget run. The final three columns count successful seeds out of 101. The generator restarts for each input and budget.
 
 | Case | Target | First π hit through 1,000,000 | First shuffle hit with seed 74 | Shuffle at 10,000 | Shuffle at 100,000 | Shuffle at 1,000,000 |
 |---|---:|---:|---:|---:|---:|---:|
@@ -57,7 +57,7 @@ python -m pip install gmpy2==2.2.1
 python experiment.py budget control.csv
 python experiment.py pi original.csv --k 10000 100000 1000000
 python experiment.py digits decimal.csv --k 10000 100000 1000000
-python experiment.py shuffle shuffled.csv --k 10000 100000 1000000
+python experiment.py shuffle shuffled.csv
 ```
 
 All inputs and their explicit equal-sum witnesses are in [cases.py](cases.py). Every row contains the configured budget, first-phase attempts actually used, both phase messages, balancing steps, and the two returned lists if a solution was found.

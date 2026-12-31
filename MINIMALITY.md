@@ -33,3 +33,26 @@ Using zero-based indices, the only division with no full side prefix in 400 atte
 ## Conclusion
 
 One positive integer cannot be partitioned equally. If the empty list is allowed, the balancing phase recognizes it. For every other length below the exhibited examples, the greedy phase already guarantees a hit for every solvable input. Together with [the actual runs](verify.py), this proves minimum lengths of **10** for K = 400 and **11** for the tested K = 500 and K = 1,000 configurations. The 11-element input is also shortest for simultaneous failure on all five configurations.
+
+## What a larger budget guarantees on short lists
+
+We also tested whether an actual permutation starts with one complete side for **every** division of the indices. This is a sufficient condition. Some inputs succeed earlier by skipping oversized elements. The following numbers are the first attempt counts at which *all* divisions have been seen as prefixes, with either orientation accepted.
+
+| n | Distinct cuts | Original π with enough digits | Python shuffle, seed 74 | Largest count among the 101 tested seeds |
+|---:|---:|---:|---:|---:|
+| 2 | 1 | 1 | 1 | 1 |
+| 3 | 3 | 2 | 4 | 6 |
+| 4 | 7 | 4 | 5 | 13 |
+| 5 | 15 | 19 | 9 | 41 |
+| 6 | 31 | 20 | 30 | 61 |
+| 7 | 63 | 61 | 55 | 121 |
+| 8 | 127 | 169 | 135 | 245 |
+| 9 | 255 | 477 | 337 | 583 |
+| 10 | 511 | 651 | 637 | 1,171 |
+| 11 | 1,023 | 1,416 | 1,494 | 2,615 |
+| 12 | 2,047 | 3,078 | 2,426 | 4,774 |
+| 13 | 4,095 | 8,439 | 7,191 | 11,383 |
+
+For lengths up to 13 the original π method with K = 10,000 and (n−1)K + 1 digits therefore succeeds on every solvable input, even with arbitrary values and repeated elements. So does seed 74 with K = 10,000. Each of the 101 tested Python seeds provides the same guarantee with K = 100,000. This extends the check beyond the particular numbers used to discover A10 through F12.
+
+[The complete table](data/prefixes.csv) covers all lengths and all seeds. Run `python prefix_coverage.py > coverage.csv` on CPython 3.12.14 to regenerate it. A missing prefix alone would be inconclusive because the greedy rule can also skip entries.

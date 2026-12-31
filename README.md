@@ -38,8 +38,9 @@ Both sides sum to 45. The defaults are K = 10,000 and seed 74. A returned partit
 | 10,000 | 671 / 1,010 | 1 / 101 |
 | 100,000 | 910 / 1,010 | 34 / 101 |
 | 1,000,000 | 1,010 / 1,010 | 101 / 101 |
+| 10,000,000 | 1,010 / 1,010 | 101 / 101 |
 
-Every run stops at the first hit. The last hit was at attempt 782,604 on case J23 with seed 4. The [full comparison](EXPERIMENTS.md) includes the original π shuffle and seeded decimal digits.
+Every run stops at the first hit. A separate [prefix certificate](MINIMALITY.md#what-a-larger-budget-guarantees-on-short-lists) covers every solvable input of up to 13 numbers for seed 74 at 10,000 attempts. The last hit was at attempt 782,604 on case J23 with seed 4. The [full comparison](EXPERIMENTS.md) includes the original π shuffle and seeded decimal digits.
 
 ## Reproduce the original failures
 
