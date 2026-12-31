@@ -37,3 +37,9 @@ El [verificador](verificar.py) valida las particiones y las multiplicidades de l
 ## Longitud mínima
 
 El [certificado de minimalidad](MINIMALIDAD.md) prueba que no hay fallos más cortos, incluso permitiendo enteros de cualquier tamaño. El mínimo es **10** para los 400 intentos predeterminados de la última celda y **11** para cualquiera de las configuraciones de 500 y 1 000 intentos del cuaderno. Para comprobarlo, ejecuta `python minimalidad.py`.
+
+## Fallos que persisten con cualquier cantidad de intentos
+
+El [análisis del barajado](FAMILIAS.md) da un caso de 21 enteros y dos familias infinitas. Una empieza con la lista ordenada `[11]*11 + [13]*11 + [22]`. Su solución es 11 × 11 + 22 = 11 × 13 = 143. Ninguna secuencia de dígitos decimales permite encontrarla con el barajado original.
+
+Los [diez casos de prueba](casos.py) incluyen ambos lados de cada solución, en el orden de entrada utilizado para reproducir el fallo.
