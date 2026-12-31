@@ -31,6 +31,16 @@ On CPython 3.12.14 this input succeeds on attempt 64.
 
 Both sides sum to 45. The defaults are K = 10,000 and seed 74. A returned partition is a witness. An exhausted search on an even total leaves the decision unresolved.
 
+## How many attempts worked?
+
+| Shuffle budget per input | Successful runs across 101 seeds × 10 inputs | Seeds solving all ten |
+|---:|---:|---:|
+| 10,000 | 671 / 1,010 | 1 / 101 |
+| 100,000 | 910 / 1,010 | 34 / 101 |
+| 1,000,000 | 1,010 / 1,010 | 101 / 101 |
+
+Every run stops at the first hit. The last hit was at attempt 782,604 on case J23 with seed 4. The [full comparison](EXPERIMENTS.md) includes the original π shuffle and seeded decimal digits.
+
 ## Reproduce the original failures
 
 Run the original notebook in order. Then call `hybrid_pi_partition` with one of the lists below, preserving its order. The permutations and the initial balancing split both depend on positions.
@@ -62,6 +72,8 @@ These checks execute the three full code cells of the unmodified notebook in ord
 python -m pip install mpmath==1.3.0
 python verify.py
 python minimality.py
+python -m unittest -v
+python audit.py
 ```
 
 The first definition executes 10,000,001 balancing steps on a miss, so verification may take a few seconds. The observed cycles demonstrate missed solutions. The safety limits bound the original loops.

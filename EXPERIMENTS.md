@@ -4,21 +4,21 @@
 
 ## Results by case
 
-The following table covers completed batches. Each entry in the final two columns counts successful seeds out of 101. The experiment restarts the generator for each input and budget.
+All **1,010 input–seed combinations** succeeded by one million attempts with Python's shuffle. The latest first hit was attempt **782,604** on J23 with seed 4. The final three columns count successful seeds out of 101. The generator restarts for each input and budget.
 
-| Case | Target | First π hit through 1,000,000 | First shuffle hit with seed 74 | Shuffle at 10,000 | Shuffle at 100,000 |
-|---|---:|---:|---:|---:|---:|
-| A10 | 35 | 412 | 94 | 101 | 101 |
-| B11 | 45 | 1,362 | 64 | 101 | 101 |
-| C11 | 30 | 524 | 13 | 101 | 101 |
-| D13 | 42 | 1,270 | 320 | 101 | 101 |
-| E11 | 28 | 479 | 4 | 101 | 101 |
-| F12 | 35 | 520 | 139 | 101 | 101 |
-| G21 | 203 | None | 2,859 | 17 | 84 |
-| H21 | 201 | None | 2,859 | 27 | 97 |
-| I23 | 132 | None | 1,768 | 12 | 69 |
-| J23 | 143 | None | 1,768 | 9 | 54 |
-| **Seeds solving all ten** | | | | **1** | **34** |
+| Case | Target | First π hit through 1,000,000 | First shuffle hit with seed 74 | Shuffle at 10,000 | Shuffle at 100,000 | Shuffle at 1,000,000 |
+|---|---:|---:|---:|---:|---:|---:|
+| A10 | 35 | 412 | 94 | 101 | 101 | 101 |
+| B11 | 45 | 1,362 | 64 | 101 | 101 | 101 |
+| C11 | 30 | 524 | 13 | 101 | 101 | 101 |
+| D13 | 42 | 1,270 | 320 | 101 | 101 | 101 |
+| E11 | 28 | 479 | 4 | 101 | 101 | 101 |
+| F12 | 35 | 520 | 139 | 101 | 101 | 101 |
+| G21 | 203 | None | 2,859 | 17 | 84 | 101 |
+| H21 | 201 | None | 2,859 | 27 | 97 | 101 |
+| I23 | 132 | None | 1,768 | 12 | 69 | 101 |
+| J23 | 143 | None | 1,768 | 9 | 54 | 101 |
+| **Seeds solving all ten** | | | | **1** | **34** | **101** |
 
 Seed 74 was the only seed to solve every case within 10,000 attempts. It was chosen **after** the sweep. This observation gives no guarantee on new inputs. The same seed and input always use the same sequence prefix at each budget. The ten outcomes for a seed may be correlated.
 
@@ -53,7 +53,11 @@ python -m pip install gmpy2==2.2.1
 python experiment.py budget control.csv
 python experiment.py pi original.csv --k 10000 100000 1000000
 python experiment.py digits decimal.csv --k 10000 100000 1000000
-python experiment.py shuffle shuffled.csv --k 10000 100000
+python experiment.py shuffle shuffled.csv --k 10000 100000 1000000
 ```
 
 All inputs and their explicit equal-sum witnesses are in [cases.py](cases.py). Every row contains the configured budget, first-phase attempts actually used, both phase messages, balancing steps, and the two returned lists if a solution was found.
+
+## Audit the results
+
+Run `python audit.py` to check the input hash, witness multiplicities, targets, actual attempt limits, completeness of each published batch, duplicate records and agreement across budgets. Run `python audit.py --replay` to also reproduce every shuffle trial with [the standalone implementation](partition_shuffle.py). The latter can take several minutes.
